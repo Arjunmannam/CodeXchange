@@ -203,9 +203,11 @@ npm run dev
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Authors
 
 **Pragada Sai Ramesh**
+🎓 SRM Institute of Science and Technology
+**MANNAM ARJUN**
 🎓 SRM Institute of Science and Technology
 
 ---
